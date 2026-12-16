@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>HandBattle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <video id="cam" playsinline muted autoplay></video>
+
+  <div id="app">
+    <header>
+      <div id="round">Vòng 1</div>
+      <div id="phase"></div>
+      <div id="timer"></div>
+    </header>
+
+    <main>
+      <section id="z0" class="zone"></section>
+      <div id="divider"></div>
+      <section id="z1" class="zone"></section>
+    </main>
+
+    <div id="banner"></div>
+
+    <div id="overlay">
+      <h1 id="ov-title">HANDBATTLE</h1>
+      <button id="btn">Bắt đầu</button>
+      <p id="note">Cho phép camera trước khi bắt đầu.</p>
+    </div>
+  </div>
+
+  <script type="module" src="game.js"></script>
+</body>
+</html>
